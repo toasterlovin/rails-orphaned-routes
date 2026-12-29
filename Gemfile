@@ -13,5 +13,5 @@ gem "puma", ">= 5.0"
 
 group :development, :test do
   gem "bundler-audit", require: false
-  gem "rspec-rails", "~> 8.0"
+  gem "rspec-rails", "~> 8.1"
 end
